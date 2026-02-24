@@ -45,6 +45,7 @@ while True:
         if len(golpes) >= 3:
             #rand = random.randint(1,4)
             #writeValor(f"penny{rand}")
+            time.sleep(0.3)
             writeValor("penny4")
             print("3 Golpes detectados")
             golpes.clear()
